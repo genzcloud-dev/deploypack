@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genzcloud-deploypack"
+version = "0.1.0"
+description = "Build clean, portable deployment ZIPs without exposing local configuration."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "GENZCLOUD"}]
+keywords = ["deployment", "zip", "static-site", "devops", "packaging"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+dependencies = []
+
+[project.scripts]
+deploypack = "deploypack.cli:main"
+
+[project.urls]
+Homepage = "https://genzcloud.site/"
+Repository = "https://github.com/genzcloud-dev/deploypack"
+Issues = "https://github.com/genzcloud-dev/deploypack/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
