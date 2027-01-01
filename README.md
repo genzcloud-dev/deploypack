@@ -17,7 +17,7 @@ DeployPack solves a familiar problem: uploading a project and discovering the ar
 Python 3.10 or newer is required. Install from a checkout of this repository:
 
 ```sh
-python -m pip install .
+python -m pip install git+https://github.com/genzcloud-dev/deploypack.git
 deploypack --version
 ```
 
